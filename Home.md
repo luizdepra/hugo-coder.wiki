@@ -2,17 +2,17 @@
 
 ## Basic Usage
 
-* Quick Start
-* [Configuration](Configurarion)
+* [Quick Start](Quick Start)
+* [Configuration](Configuration)
 
 ## Extra Guides
 
-* 
-* Inverted Colors
-* Overriding Styles
+* [Multilingual Mode](Multilingual Mode)
+* [Styling Customization](Styling Customization)
+* [Inverted Colors](Inverted Colors)
 
 ## Maintainers & Developers
 
-* Contributing
+* [Contributing](Contributing)
 
 
