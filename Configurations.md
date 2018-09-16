@@ -11,7 +11,9 @@
 This theme supports:
 
 * [Google Analytics](https://gohugo.io/templates/internal/#configure-google-analytics)
-* [Disqus](https://gohugo.io/content-management/comments/#configure-disqus): Displayed within post pages. Can be disabled with `disable_comments` front-matter.
+* [Disqus](https://gohugo.io/content-management/comments/#configure-disqus):
+  * Displayed within post pages.
+  * Can be disabled with `disable_comments` front-matter.
 
 ## Theme Parameters
 
