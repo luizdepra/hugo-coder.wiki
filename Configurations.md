@@ -2,8 +2,8 @@
 
 * [About Hugo Configurations](#about-hugo-configurations)
 * [Theme Parameters](#theme-parameters)
- * [Social Icons Configuration](#social-icons-configuration)
- * [Menu Items Configurations](#menu-items-configurations)
+** [Social Icons Configuration](#social-icons-configuration)
+** [Menu Items Configurations](#menu-items-configurations)
 * [Complete Example](#complete-example)
 
 ## About Hugo Configurations
