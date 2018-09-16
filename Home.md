@@ -2,14 +2,14 @@
 
 ## Basic Usage
 
-* [Quick Start](Quick Start)
+* [Quick Start](Quick-Start)
 * [Configuration](Configuration)
 
 ## Extra Guides
 
-* [Multilingual Mode](Multilingual Mode)
-* [Styling Customization](Styling Customization)
-* [Inverted Colors](Inverted Colors)
+* [Multilingual Mode](Multilingual-Mode)
+* [Styling Customization](Styling-Customization)
+* [Inverted Colors](Inverted-Colors)
 
 ## Maintainers & Developers
 
