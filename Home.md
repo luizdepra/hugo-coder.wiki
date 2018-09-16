@@ -3,10 +3,11 @@
 ## Basic Usage
 
 * Quick Start
-* Configuration
+* [Configuration](Configurarion)
 
 ## Extra Guides
 
+* 
 * Inverted Colors
 * Overriding Styles
 
