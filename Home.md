@@ -3,7 +3,7 @@
 ## Basic Usage
 
 * [Quick Start](Quick-Start)
-* [Configuration](Configuration)
+* [Configurations](Configurations)
 
 ## Extra Guides
 
