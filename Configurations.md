@@ -28,7 +28,7 @@ These are the basic parameters used by `hugo-coder` theme.
 | avatarurl      | string | No       | Photo of the author.                     | `"images/avatar.jpg"`           |
 | favicon_32     | string | No       | Custom path to a 32x32 favicon.          | `"/img/favicon-32x32.png"`      |
 | favicon_16     | string | No       | Custom path to a 16x16 favicon.          | `"/img/favicon-16x16.png"`      |
-| hideFooter     | bool   | No       | If active, hide the footer.              | `true` or `false`              |
+| hidefooter     | bool   | No       | If active, hide the footer.              | `true` or `false`              |
 | footercontent  | string | No       | Extra text shown in the footer section.  | `"Hi, I'm a footer message!"`   |
 | hidecredits    | bool   | No       | If active, hide the footer credits.      | `true` or `false`               | 
 | hidecopyright  | bool   | No       | If active, hide the footer copyright.    | `true` or `false`               |
