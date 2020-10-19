@@ -10,10 +10,69 @@
 
 This theme supports:
 
-* [Google Analytics](https://gohugo.io/templates/internal/#configure-google-analytics)
-* [Disqus](https://gohugo.io/content-management/comments/#configure-disqus):
-  * Displayed within post pages.
-  * Can be disabled with `disable_comments` front-matter.
+* Analytics
+  * [Google Analytics](https://developers.google.com/analytics)
+  * [Fathom Analytics](https://usefathom.com/)
+  * [Plausible Analytics](https://plausible.io/)
+  * [Goat Counter](https://www.goatcounter.com/)
+* Commenting Systems
+  * [Disqus](https://commento.io/):
+  * [Commento](https://commento.io/)
+  * [Utterances](https://utteranc.es/)
+
+### Analytics
+
+#### Google Analytics
+
+Follow [these steps](https://gohugo.io/templates/internal/#configure-google-analytics).
+
+#### Fathom Analytics
+
+```
+[params.fathomAnalytics]
+  siteID = "ABCDE"
+  serverURL = "cdn.usefathom.com" # (optionnal) Replace if you use a custom domain
+```
+
+#### Plausible Analytics
+
+```
+[params.plausibleAnalytics]
+  domain = "example.com"
+  serverURL = "plausible.io" # (optionnal) Replace if you use a custom domain
+```
+
+#### Goat Counter
+
+```
+[params.goatCounter]
+  code = "code" # You will access your account at https://[code].goatcounter.com
+```
+
+### Commenting Systems
+
+Comments are displayed within post pages, but can be disabled with `disableComments` front-matter.
+
+#### Disqus
+
+Follow [these steps](https://gohugo.io/content-management/comments/#configure-disqus).
+
+#### Commento
+
+```
+[params]
+  commentoURL = "https://cdn.commento.io" # Replace if you use a custom domain
+```
+
+#### Utterances
+
+```
+[params.utteranc]
+  repo = "" # https://utteranc.es/#heading-repository
+  issueTerm = "" # https://utteranc.es/#heading-mapping
+  label = "" # https://utteranc.es/#heading-issue-label
+  theme = "" # https://utteranc.es/#heading-theme
+```
 
 ## Theme Parameters
 
@@ -26,12 +85,17 @@ These are the basic parameters used by `hugo-coder` theme.
 | description    | string | Yes      | Description of the site.                 | `"John Doe's personal website"` |
 | keywords       | string | Yes      | Site keywords.                           | `"blog,developer,personal"`     |
 | avatarurl      | string | No       | Photo of the author.                     | `"images/avatar.jpg"`           |
+| gravatar       | string | No       | Gravatar photo of the author.            | `"john.doe@example.com"`        |
 | favicon_32     | string | No       | Custom path to a 32x32 favicon.          | `"/img/favicon-32x32.png"`      |
 | favicon_16     | string | No       | Custom path to a 16x16 favicon.          | `"/img/favicon-16x16.png"`      |
-| hidefooter     | bool   | No       | If active, hide the footer.              | `true` or `false`              |
+| touchIcon      | string | No       | Custom path to a touch-icon.             | `"/img/apple-touch-icon.png     |
+| hidefooter     | bool   | No       | If active, hide the footer.              | `true` or `false`               |
 | footercontent  | string | No       | Extra text shown in the footer section.  | `"Hi, I'm a footer message!"`   |
 | hidecredits    | bool   | No       | If active, hide the footer credits.      | `true` or `false`               | 
 | hidecopyright  | bool   | No       | If active, hide the footer copyright.    | `true` or `false`               |
+| since          | bool   | No       | Date shown in the footer before now year. | `"2020"`                       |
+| maxSeeAlsoItems | number | No      | Date shown in the footer before now year. | `"2020"`                       |
+| commit         | bool   | No       | Date shown in the footer before now year. | `"2020"`                       |
 | rtl            | bool   | No       | Enable the Right To Left mode.           | `true` or `false`               |
 | math           | bool   | No       | Enable MathJax Module and add JS into your site. :'( | `true` or `false`   |
 | custom_css     | list   | No       | Add extra CSS files to the website.      | `["css/extra-style.css"]`       |
