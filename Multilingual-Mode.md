@@ -1,59 +1,73 @@
-WIP
+# Multilingual-Mode
 
-To use multilingual mode, the configuration above needs to be extended by parameters for the specific languages.
-Each `language` section overrides default site's parameters when that language is chosen.
+* [Available Languages](#available-languages)
+* [Configure Languages](#configure-languages)
+* [Translation File Example](#translation-file-example)
+
+## Available Languages
+
+This theme supports the following languages:
+
+- Arabic
+- Bangali
+- Czech
+- German
+- English
+- Spanish
+- Finnish
+- French
+- Hebrew
+- Hindi
+- Hugarian
+- Italian
+- Japanese
+- Malay
+- Dutch
+- Polish
+- Brazilian Portuguese
+- Romanian
+- Russian
+- Swedish
+- Slovak
+- Turkish
+- Simplified Chinese
+- Taiwan Chinese
+
+## Configure languages
+
+Go to [this Hugo documentation page](https://gohugo.io/content-management/multilingual/#configure-languages) to configure one or multiple languages for your website.
+
+## Translation File Example
 
 ```toml
-[params]
-    author = "John Doe"
+[category]
+other = "category"
 
-[languages]
-    [languages.en]
-        languagename = "English" # The language name to be displayed in the selector.
-        title = "John Doe"
+[tag]
+other = "tag"
 
-        # You can configure the theme parameter for each language. 
-        [languages.en.params]
-        info = "Full Stack DevOps and Magician"
-        description = "John Doe's personal website"
-        keywords = "blog,developer,personal"
+[series]
+other = "series"
 
-        [languages.en.menu] # It is possible to change the menu too.
+[author]
+other = "author"
 
-        [[languages.en.menu.main]]
-        name = "About"
-        weight = 1.0
-        url = "/about/"
+[reading_time]
+one = "One-minute read"
+other = "{{ .Count }}-minute read"
 
-        [[languages.en.menu.main]]
-        name = "Blog"
-        weight = 2.0
-        url = "/posts/"
+[page_not_found]
+other = "Page Not Found"
 
+[page_does_not_exist]
+other = "Sorry, this page does not exist."
 
-    [languages.pl]
-        languagename = "Polski"
-        title = "John Doe po polsku"
+[head_back]
+other = "You can head back to <a href=\"{{ . }}\">homepage</a>."
 
-        [languages.pl.params]
-            description = "Strona domowa John'a Doe"
-            keywords = "blog,developer,strona domowa"
-            info = "Full Stack DevOps i Magik"
+[powered_by]
+other = "Powered by"
 
-        [languages.pl.menu]
-
-            [[languages.pl.menu.main]]
-            name = "O mnie"
-            weight = 1.0
-            url = "/pl/about/"
-
-            [[languages.pl.menu.main]]
-            name = "Blog"
-            weight = 2.0
-            url = "/pl/posts/"
-
-
+[see_also]
+other = "See also in"
 ```
-
-It is possible to force Hugo to render all default language content under the language code with `defaultContentLanguageInSubdir = true`.
-In this case, remember to update your menus URLs (i.e. `/en/about/`).
