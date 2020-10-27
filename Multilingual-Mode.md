@@ -9,7 +9,7 @@
 This theme supports the following languages:
 
 - Arabic
-- Bangali
+- Bengali
 - Czech
 - German
 - English
@@ -18,7 +18,7 @@ This theme supports the following languages:
 - French
 - Hebrew
 - Hindi
-- Hugarian
+- Hungarian
 - Italian
 - Japanese
 - Malay
