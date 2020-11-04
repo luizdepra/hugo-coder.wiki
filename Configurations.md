@@ -78,7 +78,7 @@ Follow [these steps](https://gohugo.io/content-management/comments/#configure-di
 #### Utterances
 
 ```toml
-[params.utteranc]
+[params.utterances]
   repo = "" # https://utteranc.es/#heading-repository
   issueTerm = "" # https://utteranc.es/#heading-mapping
   label = "" # https://utteranc.es/#heading-issue-label
