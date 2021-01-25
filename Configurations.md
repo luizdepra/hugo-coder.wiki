@@ -15,6 +15,7 @@
 * [Theme Parameters](#theme-parameters)
   * [Social Icons Configuration](#social-icons-configuration)
   * [Menu Items Configurations](#menu-items-configurations)
+  * [CSP](#csp)
 * [Complete Example](#complete-example)
 * [Front Matter](#front-matter)
   * [Posts](#posts)
@@ -147,9 +148,29 @@ Social Icons are optional. To use them you will need to set at least all the fol
 | weight         | int    | Yes      | Icon order.                              | `1`                             |
 | url            | string | Yes      | URL to redirect.                         | `"https://github.com/johndoe/"` |
 
+An example:
+
+```toml
+[[params.social]]
+  name = "Github"
+  icon = "fa fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/johndoe/"
+[[params.social]]
+  name = "Gitlab"
+  icon = "fa fa-gitlab fa-2x"
+  weight = 2
+  url = "https://gitlab.com/johndoe/"
+[[params.social]]
+  name = "Twitter"
+  icon = "fa fa-twitter fa-2x"
+  weight = 3
+  url = "https://twitter.com/johndoe/"
+```
+
 ### Menu Items Configurations
 
-Menu Items are optional. To use them you will need to set at least all the following required parameters for each icon.
+Menu Items are optional. To use them you will need to set all the following required parameters for each icon.
 
 | Configuration  | Type   | Required | Description                              | Example                         | 
 | -------------- | ------ | -------- | ---------------------------------------- | ------------------------------- |
@@ -159,6 +180,63 @@ Menu Items are optional. To use them you will need to set at least all the follo
 | target         | string | No       | URL target attribute.                    | `"_blank"`                      |
 | rel            | string | No       | URL rel attribute.                       | `"alternate"`                   |
 | type           | string | No       | URL type attribute.                      | `"application/rss+xml"`         |
+
+An example:
+
+```toml
+[[menu.main]]
+  name = "Blog"
+  weight = 1
+  url  = "posts/"
+[[menu.main]]
+  name = "About"
+  weight = 2
+  url = "about/"
+```
+
+### CSP
+
+CSP stands for [Content Security Policy](https://developers.google.com/web/fundamentals/security/csp). These configurations are optional. To use them you will need to set all the following required parameters. See [here](https://developers.google.com/web/fundamentals/security/csp#policy_applies_to_a_wide_variety_of_resources) for reference.
+
+| Configuration  | Type        | Required | Description | Example                         | 
+| -------------- | ----------- | -------- | ----------- | ------------------------------- |
+| childsrc       | string list | Yes      |             | `["'self'"]`                    |
+| fontsrc        | string list | Yes      |             | `["'self'"]`                    |
+| formaction     | string list | Yes      |             | `["'self'"]`                    |
+| framesrc       | string list | Yes      |             | `["'self'"]`                    |
+| imgsrc         | string list | Yes      |             | `["'self'"]`                    |
+| objectsrc      | string list | Yes      |             | `["'self'"]`                    |
+| stylesrc       | string list | Yes      |             | `["'self'"]`                    |
+| scriptsrc      | string list | Yes      |             | `["'self'"]`                    |
+| prefetchsrc    | string list | Yes      |             | `["'self'"]`                    |
+
+An example:
+
+```toml
+[params.csp]
+  childsrc = ["'self'"]
+  fontsrc = [
+    "'self'",
+    "https://fonts.gstatic.com",
+    "https://cdn.jsdelivr.net/"
+  ]
+  formaction = ["'self'"]
+  framesrc = ["'self'"]
+  imgsrc = ["'self'"]
+  objectsrc = ["'none'"]
+  stylesrc = [
+    "'self'",
+    "'unsafe-inline'",
+    "https://fonts.googleapis.com/",
+    "https://cdn.jsdelivr.net/"
+  ]
+  scriptsrc = [
+    "'self'",
+    "'unsafe-inline'",
+    "https://www.google-analytics.com"
+  ]
+  prefetchsrc = ["'self'"]
+```
 
 ## Complete Example
 
