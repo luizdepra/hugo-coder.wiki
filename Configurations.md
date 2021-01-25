@@ -6,6 +6,8 @@
     * [Fathom Analytics](#fathom-analytics)
     * [Plausible Analytics](#plausible-analytics)
     * [Goat Counter](#goat-counter)
+    * [Cloudflare](#cloudflare)
+    * [Matomo](#matomo)
   * [Commenting Systems](#commenting-systems)
     * [Disqus](#disqus)
     * [Commento](#commento)
@@ -26,8 +28,10 @@ This theme supports:
   * [Fathom Analytics](https://usefathom.com/)
   * [Plausible Analytics](https://plausible.io/)
   * [Goat Counter](https://www.goatcounter.com/)
+  * [Cloudflare](https://www.cloudflare.com/analytics/)
+  * [Matomo](https://matomo.org/)
 * Commenting Systems
-  * [Disqus](https://disqus.com/):
+  * [Disqus](https://disqus.com/)
   * [Commento](https://commento.io/)
   * [Utterances](https://utteranc.es/)
 
@@ -58,6 +62,21 @@ Follow [these steps](https://gohugo.io/templates/internal/#configure-google-anal
 ```toml
 [params.goatCounter]
   code = "code" # You will access your account at https://[code].goatcounter.com
+```
+
+#### Cloudflare
+
+```toml
+[params.cloudflare]
+    token = "token"
+```
+
+#### Matomo
+
+```toml
+[params.matomo]
+    siteID = "ABCDE"
+    serverURL = "analytics.example.com"
 ```
 
 ### Commenting Systems
