@@ -179,7 +179,7 @@ disqusShortname = "yourdiscussshortname"
 
   enableTwemoji = true
 
-  colorsheme = "auto"
+  colorScheme = "auto"
   hidecolorschemetoggle = false
 
   customCSS = ["css/custom.css"]
