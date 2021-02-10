@@ -3,6 +3,7 @@
 * [About Hugo Configurations](#about-hugo-configurations)
   * [Analytics](#analytics)
     * [Google Analytics](#google-analytics)
+    * [Google Tag Manager](#google-tag-manager)
     * [Fathom Analytics](#fathom-analytics)
     * [Plausible Analytics](#plausible-analytics)
     * [Goat Counter](#goat-counter)
@@ -26,6 +27,7 @@ This theme supports:
 
 * Analytics
   * [Google Analytics](https://developers.google.com/analytics)
+  * [Google Tag Manager](https://developers.google.com/tag-manager)
   * [Fathom Analytics](https://usefathom.com/)
   * [Plausible Analytics](https://plausible.io/)
   * [Goat Counter](https://www.goatcounter.com/)
@@ -41,6 +43,13 @@ This theme supports:
 #### Google Analytics
 
 Follow [these steps](https://gohugo.io/templates/internal/#configure-google-analytics).
+
+#### Google Tag Manager
+
+```toml
+[params.googleTagManager]
+    id = "gid"
+```
 
 #### Fathom Analytics
 
