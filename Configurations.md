@@ -129,10 +129,6 @@ These are all the parameters used by `hugo-coder` theme.
 | favicon_32                    | string | No       | Custom path to a 32x32 favicon.                  | `"/img/favicon-32x32.png"`       | `"/img/favicon-32x32.png"`                       |
 | favicon_16                    | string | No       | Custom path to a 16x16 favicon.                  | `"/img/favicon-16x16.png"`       | `"/img/favicon-16x16.png"`                       |
 | touchIcon                     | string | No       | Custom path to a touch-icon                      | `"/images/apple-touch-icon.png"` | `"/images/apple-touch-icon.png"`                 |
-| hideFooter                    | bool   | No       | If true, hides the footer.                       | `false`                          | `true` or `false`                                |
-| footerContent                 | string | No       | Extra text shown in the footer section.          |                                  | `"Hi, I'm a footer message!"`                    |
-| hideCredits                   | bool   | No       | If true, hides the footer credits.               | `false`                          | `true` or `false`                                |
-| hideCopyright                 | bool   | No       | If true, hides the footer copyright.             | `false`                          | `true` or `false`                                |
 | since                         | string | No       | Date shown in the footer before now year         |                                  | `"2020"`                                         |
 | maxSeeAlsoItems               | number | No       | Series see also post count                       | `5`                              | `10`                                             |
 | commit                        | string | No       | Show the last git commit in the footer           |                                  | `"https://github.com/luizdepra/hugo-coder/tree/"`|
@@ -277,10 +273,6 @@ disqusShortname = "yourdiscussshortname"
   favicon_32 = "/img/favicon-32x32.png"
   favicon_16 = "/img/favicon-16x16.png"
 
-  footercontent = "Enter a text here."
-  hideFooter = false
-  hideCredits = false
-  hideCopyright = false
   since = 2019
 
   enableTwemoji = true
